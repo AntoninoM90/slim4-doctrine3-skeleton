@@ -34,25 +34,25 @@
         "ext-mbstring": "*",
         "doctrine/dbal": "^4",
         "doctrine/doctrine-bundle": "^3.4",
-        "doctrine/migrations": "^3.9",
+        "doctrine/migrations": "^3.10",
         "doctrine/orm": "^3",
         "fig/http-message-util": "^1.1",
         "monolog/monolog": "^3.13",
         "php-di/php-di": "^7.1",
         "slim/psr7": "^1.8",
-        "slim/slim": "^4.15",
+        "slim/slim": "^4.16",
         "symfony/cache": "^7",
         "symfony/validator": "^8.1",
         "symfony/var-exporter": "^7",
         "vlucas/phpdotenv": "^5.8",
-        "zircote/swagger-php": "^7.8"
+        "zircote/swagger-php": "^7.13"
     },
     "require-dev": {
         "jangregor/phpstan-prophecy": "^2.3",
         "phpspec/prophecy-phpunit": "^2.5",
         "phpstan/extension-installer": "^1.4.3",
         "phpstan/phpstan": "^2.4",
-        "phpunit/phpunit": "^13.4",
+        "phpunit/phpunit": "^13.5",
         "squizlabs/php_codesniffer": "^4.0"
     },
     "config": {
