@@ -34,7 +34,7 @@
         "ext-mbstring": "*",
         "doctrine/dbal": "^4",
         "doctrine/doctrine-bundle": "^3.4",
-        "doctrine/migrations": "^3.9",
+        "doctrine/migrations": "^3.10",
         "doctrine/orm": "^3",
         "fig/http-message-util": "^1.1",
         "monolog/monolog": "^3.13",
