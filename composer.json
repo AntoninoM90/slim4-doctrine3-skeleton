@@ -40,7 +40,7 @@
         "monolog/monolog": "^3.13",
         "php-di/php-di": "^7.1",
         "slim/psr7": "^1.8",
-        "slim/slim": "^4.15",
+        "slim/slim": "^4.16",
         "symfony/cache": "^7",
         "symfony/validator": "^8.1",
         "symfony/var-exporter": "^7",
